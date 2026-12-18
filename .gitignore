@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+chroma_db/
+.env
+wheelhouse/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
